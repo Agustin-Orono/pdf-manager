@@ -1,0 +1,30 @@
+git borrar consola
+---> clear
+
+crear mi rama
+---> git switch -c "mi_ramubi"
+
+Ver el estado de mi rama
+---> git statusmi
+            -rojo no confirmado
+            -verde confirmado
+
+confirmar cambios paso 1
+---> git add . -> all
+
+confirmar cambios paso 2
+---> git commit  -m  'micommit y comentario'
+
+ver todos commit 
+---> git log --online
+
+pasamos cambios al proyecto original
+--->  git switch main
+--->  git merge  + 'micommit'
+
+subir cambios ya al repo [sin cambios de otras personas en el momento]
+---> git push 
+
+subir cambios al repo con cambios de otras personas
+---> git pull
+---> git push
